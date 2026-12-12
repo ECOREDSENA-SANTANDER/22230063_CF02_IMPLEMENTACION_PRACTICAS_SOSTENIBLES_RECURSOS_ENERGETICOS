@@ -1,106 +1,611 @@
 @use 'variables' as *
 .banner-principal-decorativo
   &-1
-    animation: float1 2.8s ease-in-out infinite alternate
-    position: absolute
-    top: 68%
-    left: -10%
-    width: 20%
-  &-2
-    animation: float1 2.5s ease-in-out infinite alternate
+    animation: float1 3.0s ease-in-out infinite alternate
     position: absolute
     top: 30%
-    right: 10%
-    width: 20%
-
+    right: 58%
+    width: 100px
+  &-3
+    animation: float1 2.5s ease-in-out infinite alternate
+    position: absolute
+    top: 65%
+    right: 70%
+    width: 100px
+  &-2
+    animation: float1 2.0s ease-in-out infinite alternate
+    position: absolute
+    top: 60%
+    right: 5%
+    width: 100px
 
 @keyframes float1
   0%
     transform: translateY(20px)
-
   100%
     transform: translateY(0px)
+  
 
 .col-lg-7.col-xxl-5.ps-4.ps-sm-5.py-4.py-sm-5.banner-principal__info
   flex: 0 0 auto !important
-  width: 58.33333333% !important
-.banner-principal__img 
-  padding-bottom: 0 !important;
-.banner-principal__row .banner-principal__img 
-    width: 33%;
-    
-.banner-principal p, .banner-principal h1, .banner-principal h2, .banner-principal h3, .banner-principal h4, .banner-principal h5, .banner-principal h6
-  color: $color-sistema-texto !important  
+  width: 53% !important
+  @media screen and (max-width: $bp-max-md)
+    width: 95% !important
 
-.boton *, .boton--sm *,
-.barra-avance__boton--regresar span
-  color: $white !important
-.banner-interno__titulo h1, .banner-interno__titulo h2, 
-.banner-interno__titulo h3, .banner-interno__titulo h4, 
-.banner-interno__titulo h5, .banner-interno__titulo h6
-  color: $color-sistema-texto !important  
+
+
+.banner-principal__row .banner-principal__img
+  width: 550px !important
+  @media screen and (max-width: $bp-max-xl)
+    width: 400px !important
 .titulo-principal.color-acento-contenido .titulo-principal__numero span
-  color: $white !important
-figcaption 
-    font-weight: normal !important
-
+  color: white !important   
 .banner-interno__titulo__icono i
-    color: $color-acento-botones !important;
+  color: $color-primario
+figcaption
+  font-weight: normal
 
 
-/**************************************************************/
-/***CUSTOM STYLES***/
-/**************************************************************/
-.p-full-width
-  padding: 3rem 3.5rem!important;
-.bg-full-width
+.banner-principal
+  @media (max-width: $bp-max-md)
+    .tarjeta
+      background-image: url('../assets/curso/portada/tablet.png') !important
+      background-repeat: no-repeat 
+      background-size: 100% 100%
+      background-position: cover
+    &__info
+      padding-top: 8% !important 
+      padding-right: 5% !important
+  @media (max-width: 767px) 
+    .tarjeta
+      background-image: url('../assets/curso/portada/movil.png') !important
+      background-repeat: no-repeat 
+      background-size: 100% 100%
+      background-position: cover
+    &__info
+      padding-top: 15% !important 
+      padding-right: 5% !important
+.banner-interno__fondo    
+  background-image: url("../assets/curso/portada/portada.png") !important
+
+
+.img-t
+  width: auto
+  height: auto 
+.img-a
+  display: block
+  margin: auto
+
+
+.titulo-sexto
+  border-left: 10px solid
+  padding: 6px 0 6px 8px
+  border-left-color: #534EDD !important
+
+
+//INTRO
+
+.bg1
+  background-color: #DAF5EE
+
+
+//TEMA1
+
+
+.titulo
+  background-color: #A9B9F7
+  border-radius: 50px 60px 20px 50px
+  width: fit-content
+  padding: 8px 20px 8px 75px
+  position: relative
+  display: inline-flex
+  align-items: center
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    padding: 8px 20px 8px 65px
+.titulo img
+  width: 63px
+  height: 63px
+  position: absolute
+  top: 50%
+  left: 0px 
+  transform: translateY(-50%)
+  object-fit: contain
+  z-index: 1
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    width: 55px
+    height: 55px
+  @media only screen and (max-width: 767px)
+    width: 55px
+    height: 55px
+
+  
+.acordion__accion__btn--b
+  background-color: #A8ED2F
+  transition: all 0.3s ease-out
+  border: #A8ED2F
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15)
+.acordion__activo
+  background-color: #DAF5EE!important
+  transition: all 0.3s ease-out
+.tarjeta--grey
+  border-radius: 20px
+  background-color: #A3E2D9
+.acordion.press .acordion__activo .acordion__accion__btn--b
+  background-color: #534EDD
+  color: white
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15)
+
+
+.pasos-a__linea__esquina__linea 
+    border: 3px solid
+    width: 100%
+    position: relative
+    border-radius: 0px
+.pasos-a.color-primario .pasos-a__circle 
+    background-color: #534EDD
+.pasos-a.color-primario .pasos-a__circle div 
+    color: white
+.pasos-a.color-primario .pasos-a__numero::after
+    border-left-color: #534EDD
+.pasos-a.color-primario .pasos-a__linea .hor-line 
+    border-top-color: #534EDD
+.pasos-a.color-primario .pasos-a__linea__esquina__linea 
+    border-color:#534EDD
+@media only screen and (max-width: 767px)
+  .cel
+    display: none
+@media only screen and (min-width: 768px) and (max-width: 1023px)
+  .cel
+    display: none
+
+
+.fondo1
+  background: url('../assets/curso/tema1/fondo1.png')
+  background-size: 100% 80%
+  background-repeat: no-repeat
+  background-position: center 
+  margin-inline: -3.4rem
+  @media screen and (max-width: 992px)
+    margin-inline: -3rem
+  @media screen and (max-width: 767px)
+    margin-inline: -2.4rem
+    margin-right: -2rem
+    margin-left: -2rem
+    background-size:  100% 100%
+
+
+.bg2
+  background-color: #F3F9FF
+  border-radius: 15px 15px 0 0
+
+
+.tarjetaf
+  background: url('../assets/curso/tema1/fondo2.png')
+  background-size: 100% 100% 
+  background-repeat: no-repeat
+  background-position: center
+  border-radius: 20px
+  overflow: hidden
+  transition: transform 0.3s ease
+  -webkit-mask-image: -webkit-radial-gradient(white, black)
+  backface-visibility: hidden  
+  transform: translateZ(0) 
+  & > *
+    border-radius: inherit
+@media (max-width: 991px)
+  .tarjetaf
+    border-radius: 20px
+@media (max-width: 575px)
+  .tarjetaf
+    border-radius: 20px
+.slyder-a__bullets__item 
+  background-color: #505EA3
+  border-color: #505EA3
+.slyder-a__bullets__item--active 
+  background-color: #A8ED2F !important
+  border-color: #A8ED2F !important
+.slyder-a__btn--sigt, .slyder-a__btn--atrs 
+  background-color: #A8ED2F
+  border: 1px solid #A8ED2F
+  opacity: 1
+
+.titulo-caja
+  position: static !important
+  float: none !important
+  width: fit-content
+  max-width: 100%
+  margin: 0 0 1rem
+  padding: 0.5rem 0.75rem
+  background-color: #A9B9F7
+  border-radius: 15px
+  @media (max-width: 991.98px)
+    display: block !important
+
+.subtitu,
+.subtitulo
+  margin-bottom: 0px
+  border-left: 8px solid  #534EDD !important
+  padding: 34px 0px 15px 0px
+  border-radius: 50px
+  @media only screen and (max-width: 767px)
+    display: none
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    display: none
+.subtitu
+  padding: 15px 0px 15px 0px
+.ssu
+  background-color: #A9B9F7
+  border-radius: 0px 10px 10px 0px
+  width: fit-content
+  @media only screen and (max-width: 767px)
+    border-radius: 15px
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    border-radius: 15px
+
+
+.acordion__accion__btn--a
+  background-color: #A8ED2F
+  box-shadow: 0px 0px 7px 2px rgba(0,0,0,.3)
+.acordion .tarjeta--azull
+  background-color: #A3E2D9
+.acordion__accion__btn--a i, .acordion__accion__btn--b i .activ
+  color: black
+.acordion.activ .acordion__activo .acordion__accion__btn--a
+  background-color: #534EDD
+  i
+    color: white !important
+.activ
+  .acordion__activo 
+    background-color: #CDF0E6!important
+    transition: all 0.3s ease-out
+
+.foto-pc
+  @media (max-width: 1300px)
+    display: none
+
+.tabla-a thead 
+    border-top: none
+    color: white
+    background-color: #534EDD
+    text-align: left !important
+.tabla-a th
+    border-color: #534EDD
+.tabla-a
+  table th
+    padding: 15px 13px
+  table td 
+    padding: 10px 15px
+.tabla-a.peq table
+  min-width: 300px !important
+  td, th
+    overflow-wrap: break-word
+    word-wrap: break-word
+    white-space: normal 
+    vertical-align: top
+    text-align: left
+.gr
+  background-color: #F6F6F6
+.bl
+  background-color: #FFFFFF
+
+
+
+//TEMA2
+
+.tabs-c.color-primario .tabs-c__tab--active 
+  background-color: white
+  font-weight: 900
+.tabs-c__tab 
+  background-color: #36C59D
+  border-bottom: 6px solid #55CB5D
+.tabs-c.color-primario .tabs-c__tab--active 
+  border-bottom-color: #A8ED2F !important
+.tabs-c.color-primario .tabs-c__tab--active:before 
+  border-top-color: #A8ED2F
+.tabs-c__tab--active 
+  border-bottom: 6px solid !important
+.tabs-c__header 
+  margin-bottom: -7px
+.tabs-c__tab:after 
+  width: 2.5px;
+  height: 25px;
+  top: 50%;
+  right: -2px;
+  background-color: #534EDD
+.bg3
+  background-color: #A9B9F7
+
+
+.img-d
+  float: right
+
+
+.bg4
+  background-color: #A3E2D9
+
+
+.bg5
+  background-color: #F3F9FF
+
+
+.bg6
+  background-color: #1DB4C9
+  border-radius: 20px 0px 0px 20px
+  @media only screen and (max-width: 767px)
+    border-radius: 20px
+.bg7
+  background-color: #12894A
+  border-radius: 0px 20px 20px 0px
+  @media only screen and (max-width: 767px)
+    border-radius: 20px
+
+
+.bg8
+  background-color: #36C59D
   background-size: cover
   background-repeat: no-repeat
-  background-position: bottom
-  margin-inline: -3.3rem
-.bg-fondo
-  &-1
-    //background-image: url(../assets/curso/bg/3.svg)
-.bg-color
-  &-1
-    background-color: $color-primario
+  background-position: center
+  border-radius: 20px
+  transition: all 0.3s ease
+  cursor: pointer
+  &:hover 
+    background-color: #DAF5EE
+    transform: translateY(-5px)
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15)
+  .bg9
+    background-color: white
+    width: fit-content
+    margin: 0 auto
+    transition: all 0.3s ease  
+  h4
+    color: black
+    transition: color 0.3s ease
 
 
-
-
-
-
-
-/**************************************************************/
-/*Media Queries*/  
-/**************************************************************/
-
-//// DESKTOP SMALL 1400--------------------------------------
-@media screen and (max-width: $bp-min-xxl)
-  .mb-cus
-    margin-bottom: 2em  !important 
-
-//// TABLET 992--------------------------------------
-@media screen and (max-width: $bp-max-md)
-  .mb-cus
-    margin-bottom: 2em  !important  
-  .col-lg-7.col-xxl-5.ps-4.ps-sm-5.py-4.py-sm-5.banner-principal__info
-    width: 90% !important
-
-  
- 
-  
-//// TABLET MINI 768--------------------------------------
-@media screen and (max-width: $bp-min-md)
-  .mb-cus
-    margin-bottom: 2em  !important  
+.fondo3
+  background: url('../assets/curso/tema2/fondo3.png')
+  background-size: 100% 80%
+  background-repeat: no-repeat
+  background-position: center 
+  margin-inline: -3.4rem
+  @media screen and (max-width: 992px)
+    margin-inline: -3rem
+  @media screen and (max-width: 767px)
+    margin-inline: -2.4rem
+    margin-right: -2rem
+    margin-left: -2rem
+    background-size:  100% 100%
 
   
+.bg13
+  background-color: #505EA3
+  border-radius: 50px
+  width: fit-content
 
-//// MOBILE 576--------------------------------------
-@media screen and (max-width: $bp-min-sm)
-  .mb-cus
-    margin-bottom: 2em  !important
 
-  
- 
+.bg10
+  background-color: #1DB4C9
+
+
+.linea-tiempo-d.color-secundario .linea-tiempo-d__item--selected .linea-tiempo-d__item__content 
+    background-color: #DAF5EE
+.linea-tiempo-d .tarjeta 
+    border-radius: 5px
+.tarjeta--gris  
+    background-color: #A3E2D9
+.linea-tiempo-d.color-secundario.activo .linea-tiempo-d__item--selected .linea-tiempo-d__item__number 
+    background-color:#A8ED2F
+    color: black !important
+.linea-tiempo-d.color-secundario.activo .linea-tiempo-d__item__number 
+    background-color: #A3E2D9
+@media only screen and (max-width: 767px)
+  .linea-tiempo-d.color-acento-boton .linea-tiempo-d__item--selected .linea-tiempo-d__item__content 
+    padding: 1rem
+  .linea-tiempo-d .tarjeta 
+    border-radius: 5px
+    padding: 0.8rem
+@media only screen and (min-width: 768px) and (max-width: 1023px)
+  .linea-tiempo-d.color-acento-boton .linea-tiempo-d__item--selected .linea-tiempo-d__item__content 
+    padding: 0.5rem
+@media only screen and (min-width: 1024px) and (max-width: 1439px)
+  .linea-tiempo-d.color-acento-boton .linea-tiempo-d__item--selected .linea-tiempo-d__item__content 
+    padding: 0.5rem
+
+
+.tab1
+  th:nth-child(1) 
+    width: 16%
+  th:nth-child(2) 
+    width: 29%
+  th:nth-child(3) 
+    width: 25%
+  th:nth-child(4) 
+    width: 30%
+.left
+  text-align: left
+.tabla-a table
+  td, th
+    overflow-wrap: break-word
+    word-wrap: break-word
+    white-space: normal 
+    vertical-align: top
+    text-align: left
+
+
+.bloque-texto-g.color-secundario
+  background-color: #16998E
+  border-radius: 0px 15px 195px 0px
+  @media only screen and (max-width: 767px)
+    border-radius: 0px
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    border-radius: 0px 
+  .bloque-texto-g__texto 
+    position: relative
+    width: 75%
+    border-radius: 120px 15px 150px 120px
+    @media only screen and (max-width: 767px)
+      position: relative
+      width: 100%
+      border-radius: 0px
+    @media only screen and (min-width: 768px) and (max-width: 1023px)
+      position: relative
+      width: 100%
+      border-radius: 0px
+
+
+
+
+.sob1
+  margin-left: -14% 
+  margin-bottom: -0px
+  z-index: 2
+.crd--avatarHorizontal
+  position: relative
+  padding-right: 10rem
+  & > *
+    position: relative
+  p
+    margin-bottom: 0
+  &::before
+    position: absolute
+    content: ''
+    top: 0
+    right: 0
+    width: calc( 100% - 60px)
+    height: 100%
+    background-color: #DAF5EE
+    @media only screen and (max-width: 767px)
+      width: calc( 100% - 0px)
+    @media only screen and (min-width: 768px) and (max-width: 1023px)
+      width: calc( 100% - 0px)
+  @media (max-width: 1000px)
+    padding-right: 1rem
+.crd--first
+  &::before
+    background-color: #A3E2D9
+    border-top-left-radius: 30px
+.crd--last
+  &::before
+    border-bottom-left-radius: 30px
+    background-color: #A3E2D9
+
+
+
+//TEMA3
+
+
+.formula 
+  display: flex
+  justify-content: center
+  font-size: 1.5rem
+  text-align: center
+
+.for-van-wrap
+  text-align: center
+  overflow: hidden
+.for-van-math
+  display: block
+  width: fit-content
+  max-width: 100%
+  margin: 0 auto
+  font-family: inherit
+  font-size: 1.05rem
+  font-style: normal
+  line-height: 1.9
+  mi,
+  mtext
+    font-family: inherit
+    font-style: normal
+    font-weight: bold
+    text-transform: none
+    
+.formula-pr
+  display: flex
+  justify-content: center
+  align-items: center
+  text-align: center
+  padding: 1rem .5rem
+.formula-pr-math
+  display: block
+  width: auto
+  max-width: 100%
+  margin: 0
+  font-family: inherit
+  font-size: clamp(.9rem, 2.2vw, 1.05rem)
+  font-style: normal
+  line-height: normal
+  mi,
+  mtext,
+  mo,
+  mn
+    font-family: inherit
+    font-style: normal
+    text-transform: none
+
+.bgw
+  background-color: white
+
+.imaa
+  width: 110px
+  height: 110px
+.bg11
+  background-color: #A3E2D9
+  border-radius: 20px
+
+
+.bg12
+  margin-inline: -3.4rem
+  @media screen and (max-width: 992px)
+    margin-inline: -3rem
+  @media screen and (max-width: 767px)
+    margin-inline: -2.4rem
+    margin-right: -2rem
+    margin-left: -2rem
+    background-size:  100% 100%
+
+.tab2
+  th:nth-child(1) 
+    width: 19%
+  th:nth-child(2) 
+    width: 25%
+  th:nth-child(3) 
+    width: 29%
+  th:nth-child(4) 
+    width: 27%
+
+
+.bg14
+  background-color: #DAF5EE
+  border-radius: 10px
+
+
+.text-right
+  text-align: right !important
+  padding-right: 175px !important
+
+.lista-ul
+  list-style: none
+  padding: 0
+  li
+    align-items: flex-start
+    gap: 0em
+  .fa-star,
+  .fa-angle-right
+    color: #534EDD
+    flex: 0 0 1.2em
+    width: 0.5em !important
+    height: 0.5em !important
+    margin-top: -0em
+  .fa-star
+    font-size: 0.75em
+    flex: 0 0 0.9em
+    margin-top: 0.1em
+  .fa-angle-right
+    color: black
+  .fa-asterisk
+    color: black
+    font-size: 0.7em
+    flex: 0 0 auto
+    width: auto
+    margin-right: 0.2em
+    margin-top: 0.1em

@@ -19,488 +19,598 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Microcontroladores y sensores',
+      tema: 'Acciones y estrategias de eficiencia energética.',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> evaluar la comprensión de los conceptos fundamentales del componente formativo.',
       barajarPreguntas: true,
-      titulo_aprobado: '¡BUEN TRABAJO!',
+      titulo_aprobado: '¡FELICIDADES!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Cuál es el eje fundamental de la sostenibilidad mencionado en el componente formativo que convierte el ahorro de recursos en rentabilidad?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'La auditoría energética (AE).',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+              texto: 'La eficiencia energética (EE).',
               esCorrecta: true,
             },
-            {
-              id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
-              esCorrecta: false,
-            },
+            { id: 'c', texto: 'La Ley 2099 de 2021.', esCorrecta: false },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'La tasa interna de retorno (TIR).',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
           mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            '¿Qué ley colombiana se cita como marco de referencia para la implementación de soluciones de sostenibilidad energética?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: '<em>Auto</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'Ley 1715 de 2014.', esCorrecta: false },
+            { id: 'b', texto: 'Ley 99 de 1993.', esCorrecta: false },
+            { id: 'c', texto: 'Ley 2099 de 2021.', esCorrecta: true },
+            { id: 'd', texto: 'Decreto 1076 de 2015.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
+          texto:
+            'Dentro de la transición del análisis a la acción, ¿cuál es el primer paso mencionado en la estructura del contenido?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
+              texto: 'Estrategias de intervención en fuerza motriz.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Cálculo del valor actual neto (VAN).',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
-              esCorrecta: false,
+              texto: 'Reducción de emisiones de CO<sub>2</sub>.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto: 'Fundamentos de la auditoría energética (AE).',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            '¿Qué elemento es crucial definir para establecer los objetivos de ahorro en una gestión energética?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'La línea base de consumo.', esCorrecta: true },
+            {
+              id: 'b',
+              texto: 'El presupuesto de <em>marketing.</em>',
+              esCorrecta: false,
+            },
+            { id: 'c', texto: 'La cantidad de empleados.', esCorrecta: false },
+            {
+              id: 'd',
+              texto: 'El organigrama de la empresa.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 5,
+          texto:
+            '¿En cuáles de los siguientes usos finales se profundiza para las estrategias de intervención?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Transporte y logística.', esCorrecta: false },
+            {
+              id: 'b',
+              texto: 'Fuerza motriz, iluminación y climatización.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Domótica y entretenimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Reciclaje de residuos y agua.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 6,
+          texto:
+            'Al finalizar el componente, ¿qué documento integral está capacitado para formular el aprendiz?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto: 'Un manual de convivencia ambiental.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
+              texto: 'Una propuesta de valor integral.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
+              texto: 'Un inventario de maquinaria.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
+              texto: 'Una factura de servicios públicos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
+            '¿Cuál de estos indicadores financieros se utiliza para determinar el período de recuperación de la inversión?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'TIR', esCorrecta: false },
+            { id: 'b', texto: 'VAN', esCorrecta: false },
+            { id: 'c', texto: 'PR', esCorrecta: true },
+            { id: 'd', texto: 'CO<sub>2</sub>', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué representa la tasa interna de retorno (TIR) en la evaluación de proyectos energéticos?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto: 'La rentabilidad propia del proyecto.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'El costo total de la energía.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'La cantidad de kilovatios ahorrados.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'El tiempo que tarda en dañarse un motor.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            'Además de la rentabilidad económica, ¿con qué otro objetivo se articulan los indicadores financieros?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Aumento de la jornada laboral.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Objetivos de sostenibilidad (ejemplo: reducción de CO<sub>2</sub>).',
               esCorrecta: true,
             },
+            {
+              id: 'c',
+              texto: 'Cambio de nombre de la empresa.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Cumplimiento de metas de ventas.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 10,
           texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
+            '¿Qué permite garantizar la viabilidad técnica y financiera de las acciones de mejora?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Comprar el equipo más barato.',
+              esCorrecta: false,
+            },
+            { id: 'b', texto: 'Ignorar la línea base.', esCorrecta: false },
+            {
+              id: 'c',
+              texto: 'La formulación de una propuesta de valor integral.',
               esCorrecta: true,
             },
             {
-              id: 'b',
-              texto: 'Falso',
+              id: 'd',
+              texto: 'Aumentar el consumo de recursos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 11,
           texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Cuál es el propósito de la medición y verificación (M&V) después de implementar una medida de eficiencia energética?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'Determinar el número de equipos instalados en la organización.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Comparar el consumo posterior a la intervención con la línea base ajustada para verificar los ahorros obtenidos.',
               esCorrecta: true,
             },
+            {
+              id: 'c',
+              texto: 'Establecer los horarios laborales de los trabajadores.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Calcular únicamente el costo inicial de adquisición de los equipos.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión del proceso de medición y verificación del desempeño energético. Identifica que comparar el consumo posterior a la intervención con la línea base ajustada permite comprobar los ahorros obtenidos.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los contenidos del componente formativo relacionados con la medición y verificación del desempeño energético, la línea base ajustada y los procedimientos para comprobar los ahorros reales después de implementar medidas de eficiencia energética.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Qué etapa es considerada clave para la consolidación de la eficiencia energética?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'La etapa de proposición e implementación de soluciones.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'La etapa de cierre de la empresa.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La etapa de contratación de personal.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'La etapa de diseño de logotipos.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 13,
+          texto: '¿Qué significa VAN en el contexto de evaluación económica?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Vehículo de acción nacional.',
+              esCorrecta: false,
             },
+            { id: 'b', texto: 'Valor actual neto.', esCorrecta: true },
+            { id: 'c', texto: 'Volumen de ahorro nominal.', esCorrecta: false },
             {
-              id: 'b',
-              texto: 'Falso',
+              id: 'd',
+              texto: 'Validación de acciones nuevas.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            '¿A qué se refiere el término "climatización" en el componente?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
+            { id: 'a', texto: 'Estudio de las nubes.', esCorrecta: false },
             {
-              id: 'a',
-              texto: 'Verdadero',
+              id: 'b',
+              texto: 'Ajuste de salarios por inflación.',
               esCorrecta: false,
             },
             {
-              id: 'b',
-              texto: 'Falso',
+              id: 'c',
+              texto: 'Sistemas de aire acondicionado y calefacción.',
               esCorrecta: true,
             },
+            {
+              id: 'd',
+              texto: 'Viajes a diferentes zonas climáticas',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
+            '¿Cuál es el beneficio económico directo de la eficiencia energética según el texto?',
+          imagen: '@/assets/actividad/imagen1.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Obtención de préstamos bancarios.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Conversión del ahorro de recursos en rentabilidad.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Aumento del precio de los productos.',
+              esCorrecta: false,
+            },
+            { id: 'd', texto: 'Pago de más impuestos.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué tipo de motores o sistemas se asocian comúnmente con la "fuerza motriz"?',
+          imagen: '@/assets/actividad/imagen1.png',
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Paneles solares.', esCorrecta: false },
+            { id: 'b', texto: 'Bombillas LED.', esCorrecta: false },
+            {
+              id: 'c',
+              texto: 'Motores eléctricos industriales.',
+              esCorrecta: true,
+            },
+            { id: 'd', texto: 'Pantallas de computador.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 17,
+          texto:
+            '¿Por qué es determinante la evaluación de viabilidad económica?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Para cumplir con la ley de gravedad.',
+              esCorrecta: false,
+            },
+            { id: 'b', texto: 'Para la toma de decisiones.', esCorrecta: true },
+            { id: 'c', texto: 'Para despedir empleados.', esCorrecta: false },
+            { id: 'd', texto: 'Para decorar las oficinas.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Qué acción permite aplicar la gestión de la demanda para reducir los costos de energía durante las horas pico?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Mantener todos los equipos funcionando a máxima capacidad durante todo el día.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Incrementar el consumo energético durante los periodos de mayor demanda.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Trasladar el funcionamiento de procesos no esenciales a las horas valle, cuando el costo de la energía es menor.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto:
+                'Reemplazar todos los equipos eléctricos sin analizar sus horarios de operación.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la gestión de la demanda energética. Reconoce que trasladar el consumo de las horas pico a las horas valle puede reducir los costos operativos sin necesariamente disminuir el consumo total de energía.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los contenidos del componente formativo relacionados con la gestión de la demanda energética, el desplazamiento de cargas y la programación de procesos en horarios de menor costo para optimizar los gastos asociados al consumo de energía.',
+        },
+        {
+          id: 19,
+          texto:
+            'En el contexto de sostenibilidad, ¿qué representa el CO<sub>2</sub>?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Un tipo de combustible nuevo.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Un indicador de emisiones que se busca reducir.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'El nombre de un indicador financiero.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Una marca de motores eficientes.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia un buen dominio de los conceptos sobre Acciones y estrategias de eficiencia energética.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 20,
+          texto:
+            '¿Qué criterio permite determinar si un proyecto de eficiencia energética genera rentabilidad según el valor actual neto (VAN)?',
+          imagen: '@/assets/actividad/imagen1.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Que el consumo energético permanezca igual después de la intervención.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Que la inversión inicial sea mayor que los ahorros económicos proyectados.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Que el proyecto no requiera seguimiento ni medición de resultados.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Que el valor actual neto sea positivo, lo que indica que el proyecto genera valor económico.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión del valor actual neto como indicador financiero. Identifica que un VAN positivo indica que el proyecto genera valor económico y constituye un criterio favorable para su aceptación.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los contenidos del componente formativo relacionados con la viabilidad económica de los proyectos de eficiencia energética, especialmente la interpretación del valor actual neto (VAN), la tasa interna de retorno (TIR) y el período de recuperación de la inversión (PR).',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Posee una buena comprensión sobre los conceptos fundamentales para el desarrollo del componente. ¡Siga explorando este fascinante mundo de las energías renovables!',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
-    },
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: '@/assets/actividad/imagen1.png',
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
-        },
-        {
-          id: 2,
-          texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 3,
-          texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
-        },
-      ],
+        'No ha superado la actividad. Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
     },
   }),
 }
